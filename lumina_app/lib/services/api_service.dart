@@ -43,6 +43,10 @@ class LuminaApiResponse {
 class LuminaApiService {
   // Determine default Flask API base URL based on platform
   static String get defaultBaseUrl {
+    const configuredUrl = String.fromEnvironment('LUMINA_API_URL');
+    if (configuredUrl.isNotEmpty) {
+      return configuredUrl.replaceFirst(RegExp(r'/+$'), '');
+    }
     if (kIsWeb) {
       return 'http://localhost:5000';
     }

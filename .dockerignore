@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!requirements.inference.txt
+!app.py
+!main.py
+!assistant.py
+!9_pipeline.py
+!whisper-kids-speech-model.zip
